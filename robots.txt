@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://winstonsalempainting.com/sitemap.xml
